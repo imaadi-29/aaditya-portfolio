@@ -17,7 +17,7 @@ export function ThinkingProcess() {
       <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
         <div className="flex snap-x snap-mandatory gap-0 overflow-x-auto py-10 lg:grid lg:grid-cols-[repeat(4,1fr)_0.9fr] lg:overflow-visible">
           {siteConfig.thinking.map((step, i) => {
-            const Icon = icons[i];
+            const Icon = icons[i]!;
             return (
               <Reveal
                 key={step.number}
