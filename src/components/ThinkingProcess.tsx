@@ -2,7 +2,7 @@ import { Compass, Crosshair, Boxes, LineChart, ArrowRight } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { Reveal } from "./motion-primitives";
 
-const icons = [Compass, Crosshair, Boxes, LineChart];
+const icons = [Compass, Crosshair, Boxes, LineChart] as const;
 
 export function ThinkingProcess() {
   return (
