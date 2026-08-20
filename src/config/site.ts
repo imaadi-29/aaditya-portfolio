@@ -117,7 +117,11 @@ export const projects: Project[] = [
         body: "TokenBrake demonstrates how an infrastructure problem becomes a product problem: who is protected, what fails open, what fails closed, and how an operator learns that containment happened.",
       },
     ],
-    assets: emptyAssets(),
+    assets: {
+      ...emptyAssets(),
+      heroImage: tbHero.url,
+      gallery: [tbHero.url, tbMetrics.url, tbShield.url],
+    },
   },
   {
     slug: "linkedin-jobs",
