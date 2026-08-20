@@ -1,4 +1,14 @@
 import portrait from "@/assets/aaditya-portrait.png.asset.json";
+import liCover from "@/assets/01-cover-hero.png.asset.json";
+import liMetrics from "@/assets/07-success-metrics.png.asset.json";
+import liWireframes from "@/assets/08-wireframes-showcase.png.asset.json";
+import tbHero from "@/assets/tokenbrake-01-hero-dashboard.png.asset.json";
+import tbMetrics from "@/assets/tokenbrake-02-metrics-detail.png.asset.json";
+import tbShield from "@/assets/tokenbrake-03-shield-comparison.png.asset.json";
+import kairoToday from "@/assets/Kairo-01-Today-Digest.png.asset.json";
+import kairoCapture from "@/assets/Kairo-02-Capture-ShareSheet.png.asset.json";
+import kairoConfirm from "@/assets/Kairo-03-Confirm-Extracted-Item.png.asset.json";
+import kairoTimeline from "@/assets/Kairo-04-Timeline.png.asset.json";
 
 export type ProjectAssets = {
   logo: string;
