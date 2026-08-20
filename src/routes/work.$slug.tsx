@@ -162,6 +162,40 @@ function ProjectDetail() {
             ))}
           </div>
 
+          {project.assets.gallery.length > 0 ? (
+            <section aria-labelledby="gallery-heading" className="mb-20">
+              <RuleReveal />
+              <Reveal>
+                <p className="eyebrow mt-8 text-primary">Visuals</p>
+                <h2 id="gallery-heading" className="display mt-3 text-[1.9rem] leading-tight">
+                  Screens &amp; artefacts
+                </h2>
+                <ul
+                  className={
+                    project.galleryLayout === "mobile"
+                      ? "mt-8 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-4"
+                      : "mt-8 grid grid-cols-1 gap-6"
+                  }
+                >
+                  {project.assets.gallery.map((src, i) => (
+                    <li
+                      key={src}
+                      className="overflow-hidden rounded-2xl border border-rule bg-card"
+                    >
+                      <img
+                        src={src}
+                        alt={`${project.shortTitle} visual ${i + 1}`}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-full w-full object-cover"
+                      />
+                    </li>
+                  ))}
+                </ul>
+              </Reveal>
+            </section>
+          ) : null}
+
           <nav
             aria-label="Project navigation"
             className="mb-20 flex flex-wrap items-center justify-between gap-6 border-t border-rule pt-8"

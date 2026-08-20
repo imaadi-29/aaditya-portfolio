@@ -1,4 +1,14 @@
 import portrait from "@/assets/aaditya-portrait.png.asset.json";
+import liCover from "@/assets/01-cover-hero.png.asset.json";
+import liMetrics from "@/assets/07-success-metrics.png.asset.json";
+import liWireframes from "@/assets/08-wireframes-showcase.png.asset.json";
+import tbHero from "@/assets/tokenbrake-01-hero-dashboard.png.asset.json";
+import tbMetrics from "@/assets/tokenbrake-02-metrics-detail.png.asset.json";
+import tbShield from "@/assets/tokenbrake-03-shield-comparison.png.asset.json";
+import kairoToday from "@/assets/Kairo-01-Today-Digest.png.asset.json";
+import kairoCapture from "@/assets/Kairo-02-Capture-ShareSheet.png.asset.json";
+import kairoConfirm from "@/assets/Kairo-03-Confirm-Extracted-Item.png.asset.json";
+import kairoTimeline from "@/assets/Kairo-04-Timeline.png.asset.json";
 
 export type ProjectAssets = {
   logo: string;
@@ -40,6 +50,7 @@ export type Project = {
   links: { label: string; href: string }[];
   stack?: string[];
   story: StorySection[];
+  galleryLayout?: "wide" | "mobile";
   assets: ProjectAssets;
 };
 
@@ -106,7 +117,11 @@ export const projects: Project[] = [
         body: "TokenBrake demonstrates how an infrastructure problem becomes a product problem: who is protected, what fails open, what fails closed, and how an operator learns that containment happened.",
       },
     ],
-    assets: emptyAssets(),
+    assets: {
+      ...emptyAssets(),
+      heroImage: tbHero.url,
+      gallery: [tbHero.url, tbMetrics.url, tbShield.url],
+    },
   },
   {
     slug: "linkedin-jobs",
@@ -125,6 +140,10 @@ export const projects: Project[] = [
       {
         label: "View full case study",
         href: "https://wide-exoplanet-c11.notion.site/Reimagining-LinkedIn-Jobs-for-Student-Internship-Application-Management-384e6a977bf88062999de4bed3fae995",
+      },
+      {
+        label: "View live case study site",
+        href: "https://silly-flan-0d4322.netlify.app",
       },
     ],
     story: [
@@ -173,7 +192,11 @@ export const projects: Project[] = [
         body: "A North Star Metric and a supporting KPI set were defined to measure whether the management layer actually reduces student drop-off. Full detail lives in the case study.",
       },
     ],
-    assets: emptyAssets(),
+    assets: {
+      ...emptyAssets(),
+      heroImage: liCover.url,
+      gallery: [liCover.url, liWireframes.url, liMetrics.url],
+    },
   },
   {
     slug: "kairo",
@@ -294,7 +317,17 @@ export const projects: Project[] = [
         note: "Product concept — prototype in progress.",
       },
     ],
-    assets: emptyAssets(),
+    galleryLayout: "mobile",
+    assets: {
+      ...emptyAssets(),
+      heroImage: kairoToday.url,
+      gallery: [
+        kairoToday.url,
+        kairoCapture.url,
+        kairoConfirm.url,
+        kairoTimeline.url,
+      ],
+    },
   },
 ];
 
