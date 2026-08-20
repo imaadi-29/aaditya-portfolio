@@ -109,7 +109,7 @@ export function Hero() {
             alt={`Portrait of ${siteConfig.personal.name}`}
             fetchPriority="high"
             decoding="async"
-            className="mx-auto w-full max-w-[460px] object-contain"
+            className="mx-auto w-full max-w-[460px] object-contain [mask-image:linear-gradient(to_bottom,black_86%,transparent)]"
           />
         </motion.div>
 

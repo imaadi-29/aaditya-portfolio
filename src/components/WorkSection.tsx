@@ -25,7 +25,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
             />
           ) : (
             <div className="h-full w-full transition-transform duration-700 ease-out group-hover:scale-[1.03]">
-              <TypographicVisual title={project.shortTitle} category={project.category} />
+              <TypographicVisual title={project.number} category={project.status} />
             </div>
           )}
         </div>
