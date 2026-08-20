@@ -184,7 +184,11 @@ export const projects: Project[] = [
         body: "A North Star Metric and a supporting KPI set were defined to measure whether the management layer actually reduces student drop-off. Full detail lives in the case study.",
       },
     ],
-    assets: emptyAssets(),
+    assets: {
+      ...emptyAssets(),
+      heroImage: liCover.url,
+      gallery: [liCover.url, liWireframes.url, liMetrics.url],
+    },
   },
   {
     slug: "kairo",
