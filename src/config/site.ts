@@ -137,6 +137,10 @@ export const projects: Project[] = [
         label: "View full case study",
         href: "https://wide-exoplanet-c11.notion.site/Reimagining-LinkedIn-Jobs-for-Student-Internship-Application-Management-384e6a977bf88062999de4bed3fae995",
       },
+      {
+        label: "View live case study site",
+        href: "https://silly-flan-0d4322.netlify.app",
+      },
     ],
     story: [
       {
