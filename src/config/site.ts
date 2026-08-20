@@ -304,7 +304,17 @@ export const projects: Project[] = [
         note: "Product concept — prototype in progress.",
       },
     ],
-    assets: emptyAssets(),
+    galleryLayout: "mobile",
+    assets: {
+      ...emptyAssets(),
+      heroImage: kairoToday.url,
+      gallery: [
+        kairoToday.url,
+        kairoCapture.url,
+        kairoConfirm.url,
+        kairoTimeline.url,
+      ],
+    },
   },
 ];
 
