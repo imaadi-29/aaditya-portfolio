@@ -50,6 +50,7 @@ export type Project = {
   links: { label: string; href: string }[];
   stack?: string[];
   story: StorySection[];
+  galleryLayout?: "wide" | "mobile";
   assets: ProjectAssets;
 };
 
