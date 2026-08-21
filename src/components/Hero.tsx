@@ -104,13 +104,19 @@ export function Hero() {
           transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
           className="order-1 lg:order-2"
         >
-          <img
-            src={siteConfig.personal.photo}
-            alt={`Portrait of ${siteConfig.personal.name}`}
-            fetchPriority="high"
-            decoding="async"
-            className="mx-auto w-full max-w-[460px] object-contain [mask-image:linear-gradient(to_bottom,black_86%,transparent)]"
-          />
+          <div className="relative mx-auto w-full max-w-[460px]">
+            <div
+              aria-hidden="true"
+              className="absolute inset-x-4 top-6 bottom-0 rounded-t-full bg-[radial-gradient(70%_60%_at_50%_35%,var(--peach),transparent_70%)] opacity-70 blur-2xl"
+            />
+            <img
+              src={siteConfig.personal.photo}
+              alt={`Portrait of ${siteConfig.personal.name}`}
+              fetchPriority="high"
+              decoding="async"
+              className="relative mx-auto w-full object-contain mix-blend-multiply [mask-image:radial-gradient(88%_78%_at_50%_44%,black_58%,transparent_100%),linear-gradient(to_bottom,black_78%,transparent_98%)] [mask-composite:intersect] [-webkit-mask-composite:source-in]"
+            />
+          </div>
         </motion.div>
 
         <motion.dl {...fade(0.4)} className="order-3 grid grid-cols-3 gap-6 lg:block">
