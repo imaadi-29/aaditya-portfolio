@@ -29,10 +29,18 @@ export function AboutSection() {
           </p>
           <p className="mt-4 max-w-md leading-relaxed text-muted-foreground">
             I enjoy breaking down complex user problems, validating ideas through research and
-            product testing, and using data to drive decisions — across analytical thinking,
-            structured problem solving, stakeholder management, execution, product
-            documentation and AI-assisted research.
+            product testing, and using data to drive decisions.
           </p>
+          <ul className="mt-8 flex max-w-lg flex-wrap gap-2.5">
+            {siteConfig.skills.strengths.map((s) => (
+              <li
+                key={s}
+                className="rounded-full border border-rule px-4 py-2 text-[0.85rem] text-foreground/85 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/50 hover:text-primary"
+              >
+                {s}
+              </li>
+            ))}
+          </ul>
           <dl className="mt-9 grid grid-cols-2 gap-6 border-t border-rule pt-7 text-sm">
             <div>
               <dt className="eyebrow text-muted-foreground">Degree</dt>
