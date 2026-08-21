@@ -9,6 +9,7 @@ import kairoToday from "@/assets/Kairo-01-Today-Digest.png.asset.json";
 import kairoCapture from "@/assets/Kairo-02-Capture-ShareSheet.png.asset.json";
 import kairoConfirm from "@/assets/Kairo-03-Confirm-Extracted-Item.png.asset.json";
 import kairoTimeline from "@/assets/Kairo-04-Timeline.png.asset.json";
+import kairoSpread from "@/assets/Kairo-Portfolio-Spread.png.asset.json";
 
 export type ProjectAssets = {
   logo: string;
@@ -320,7 +321,7 @@ export const projects: Project[] = [
     galleryLayout: "mobile",
     assets: {
       ...emptyAssets(),
-      heroImage: kairoToday.url,
+      heroImage: kairoSpread.url,
       gallery: [
         kairoToday.url,
         kairoCapture.url,
@@ -447,21 +448,10 @@ export const siteConfig = {
         "Generated 50,000+ digital impressions.",
       ],
     },
-    {
-      org: "Dark Silicon — IIIT Nagpur",
-      role: "Event Operations Head",
-      meta: "300+ participants",
-      period: "Aug 2025 – Oct 2025",
-      framing: "Event design · logistics · registrations · operations",
-      points: [
-        "Designed the event format and operational flow.",
-        "Managed logistics and registrations for 300+ participants.",
-      ],
-    },
   ],
   achievements: [
     { title: "Top 500 Teams", detail: "eYantra Robotics Competition", org: "IIT Bombay" },
-    { title: "Top 5 Finalist", detail: "Trail Tracer Line Follower Competition", org: "" },
+    { title: "Top 5 Finalist", detail: "Trail Tracer Line Follower Competition", org: "IIIT Nagpur" },
     { title: "4th Place", detail: "Build the Brand Competition", org: "IIT Roorkee" },
     { title: "Runner-Up", detail: "Nukkad Natak Competition", org: "IIIT Nagpur" },
   ],
