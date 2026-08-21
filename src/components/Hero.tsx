@@ -39,11 +39,9 @@ export function Hero() {
           </motion.p>
           <motion.p
             {...fade(0.1)}
-            className="mt-3 text-[0.95rem] leading-snug text-foreground/80"
+            className="mt-3 text-[1.05rem] leading-snug text-foreground/80"
           >
-            Product-focused
-            <br />
-            AI Product Builder
+            {siteConfig.personal.role}
           </motion.p>
           <motion.div
             initial={{ scaleX: 0 }}
@@ -77,7 +75,7 @@ export function Hero() {
             <Link
               to="/"
               hash="work"
-              className="group inline-flex items-center gap-2.5 rounded-full bg-primary px-6 py-3 text-[0.72rem] font-medium uppercase tracking-[0.16em] text-primary-foreground transition-all duration-300 hover:brightness-110"
+              className="group inline-flex items-center gap-2.5 rounded-full bg-primary px-7 py-3.5 text-[0.72rem] font-medium uppercase tracking-[0.16em] text-primary-foreground transition-all duration-300 hover:brightness-110"
             >
               Explore my work
               <Arrow />
@@ -85,17 +83,19 @@ export function Hero() {
             <Link
               to="/"
               hash="contact"
-              className="group inline-flex items-center gap-2.5 rounded-full border border-rule px-6 py-3 text-[0.72rem] font-medium uppercase tracking-[0.16em] transition-all duration-300 hover:border-primary hover:text-primary"
+              className="group inline-flex items-center gap-2.5 rounded-full border border-rule px-7 py-3.5 text-[0.72rem] font-medium uppercase tracking-[0.16em] transition-all duration-300 hover:border-primary hover:text-primary"
             >
               Let's connect
               <Arrow />
             </Link>
-            {siteConfig.social.resume ? (
+          </motion.div>
+          {siteConfig.social.resume ? (
+            <motion.div {...fade(0.74)} className="mt-6">
               <ActionLink href={siteConfig.social.resume} variant="ghost">
                 View resume
               </ActionLink>
-            ) : null}
-          </motion.div>
+            </motion.div>
+          ) : null}
         </div>
 
         <motion.div
