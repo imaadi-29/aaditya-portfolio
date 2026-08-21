@@ -39,11 +39,9 @@ export function Hero() {
           </motion.p>
           <motion.p
             {...fade(0.1)}
-            className="mt-3 text-[0.95rem] leading-snug text-foreground/80"
+            className="mt-3 text-[1.05rem] leading-snug text-foreground/80"
           >
-            Product-focused
-            <br />
-            AI Product Builder
+            {siteConfig.personal.role}
           </motion.p>
           <motion.div
             initial={{ scaleX: 0 }}
