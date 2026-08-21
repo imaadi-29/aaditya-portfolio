@@ -6,11 +6,11 @@ export function TechnicalEdge() {
   const hero = technicalProject.assets.heroImage;
 
   return (
-    <section aria-labelledby="technical-heading" className="py-16 lg:py-20">
+    <section aria-labelledby="technical-heading" className="py-20 lg:py-28">
       <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
         <Reveal>
           <p className="eyebrow text-primary">Technical edge</p>
-          <h2 className="display mt-4 text-4xl sm:text-5xl">
+          <h2 id="technical-heading" className="display mt-4 text-4xl sm:text-5xl">
             Engineering <em className="italic text-primary">depth.</em>
           </h2>
           <p className="mt-5 max-w-xl text-[1.02rem] leading-relaxed text-muted-foreground">
@@ -36,9 +36,9 @@ export function TechnicalEdge() {
             </div>
             <div>
               <p className="eyebrow text-muted-foreground">{technicalProject.category}</p>
-              <h2 id="technical-heading" className="display mt-2 text-3xl">
+              <h3 className="display mt-2 text-3xl sm:text-[2.1rem]">
                 {technicalProject.title}
-              </h2>
+              </h3>
               <p className="mt-1 text-sm text-primary">{technicalProject.subtitle}</p>
               <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
                 {technicalProject.description}
