@@ -476,6 +476,16 @@ export const siteConfig = {
       "AI-assisted Product Research",
     ],
     technical: technicalProject.stack,
+    strengths: [
+      "Analytical thinking",
+      "Structured problem solving",
+      "Stakeholder management",
+      "Execution",
+      "Product testing",
+      "User research",
+      "Product documentation",
+      "AI-assisted research",
+    ],
   },
   gallery: [] as { src: string; caption: string; label?: string }[],
 };
