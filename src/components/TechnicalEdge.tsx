@@ -10,10 +10,14 @@ export function TechnicalEdge() {
       <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
         <Reveal>
           <p className="eyebrow text-primary">Technical edge</p>
-          <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted-foreground">
+          <h2 className="display mt-4 text-4xl sm:text-5xl">
+            Engineering <em className="italic text-primary">depth.</em>
+          </h2>
+          <p className="mt-5 max-w-xl text-[1.02rem] leading-relaxed text-muted-foreground">
             Product thinking backed by a strong technical foundation — system architecture,
             implementation constraints, technical trade-offs and engineering workflows.
           </p>
+
         </Reveal>
 
         <Reveal delay={0.08}>
