@@ -10,6 +10,9 @@ import kairoCapture from "@/assets/Kairo-02-Capture-ShareSheet.png.asset.json";
 import kairoConfirm from "@/assets/Kairo-03-Confirm-Extracted-Item.png.asset.json";
 import kairoTimeline from "@/assets/Kairo-04-Timeline.png.asset.json";
 import kairoSpread from "@/assets/Kairo-Portfolio-Spread.png.asset.json";
+import siemensLogo from "@/assets/siemens-logo.png.asset.json";
+import tantrafiestaLogo from "@/assets/tantrafiesta-logo.png.asset.json";
+import abhivyaktiLogo from "@/assets/abhivyakti-logo.png.asset.json";
 
 export type ProjectAssets = {
   logo: string;
