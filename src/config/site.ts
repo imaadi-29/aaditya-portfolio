@@ -362,7 +362,7 @@ export const siteConfig = {
     phone: "+91 94239 36406",
     phoneHref: "tel:+919423936406",
     location: "India",
-    role: "Product-focused AI / Product Builder",
+    role: "Product-focused AI / Product Thinker",
     photo: portrait.url,
     tagline: "Product thinking with a technical edge.",
     positioning: "Product Management × AI × Strategy × Technology",
@@ -409,7 +409,7 @@ export const siteConfig = {
     { value: 15, suffix: "+", label: "Product enhancements recommended" },
     { value: 31, suffix: "+", label: "Events promoted through Tantrafiesta" },
     { value: 15000, suffix: "+", label: "Participants across Tantrafiesta events" },
-    { value: 50000, suffix: "+", label: "Digital impressions generated" },
+    { value: 40, suffix: "%", label: "Inter-college participation increase" },
   ],
   experience: [
     {

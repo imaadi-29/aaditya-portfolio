@@ -34,7 +34,7 @@ export function Hero() {
     <section className="relative overflow-hidden bg-[radial-gradient(120%_90%_at_70%_10%,oklch(0.965_0.03_70),var(--cream))] pt-28 pb-10 lg:pt-32">
       <div className="mx-auto grid max-w-[1400px] grid-cols-1 items-center gap-10 px-5 sm:px-8 lg:grid-cols-[1.05fr_1fr_0.35fr] lg:gap-8 lg:px-12">
         <div className="order-2 lg:order-1">
-          <motion.p {...fade(0.05)} className="eyebrow text-primary">
+          <motion.p {...fade(0.05)} className="eyebrow text-primary text-[0.78rem]">
             {siteConfig.personal.name}
           </motion.p>
           <motion.p
