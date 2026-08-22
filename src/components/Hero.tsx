@@ -114,9 +114,18 @@ export function Hero() {
               alt={`Portrait of ${siteConfig.personal.name}`}
               fetchPriority="high"
               decoding="async"
-              className="relative mx-auto w-full object-contain mix-blend-multiply [mask-image:radial-gradient(88%_78%_at_50%_44%,black_58%,transparent_100%),linear-gradient(to_bottom,black_78%,transparent_98%)] [mask-composite:intersect] [-webkit-mask-composite:source-in]"
+              className="relative mx-auto w-full object-contain opacity-[0.97] mix-blend-multiply [filter:saturate(0.96)_contrast(0.96)_brightness(1.03)_sepia(0.06)] [mask-image:radial-gradient(84%_74%_at_50%_44%,black_46%,transparent_100%),linear-gradient(to_bottom,black_68%,transparent_98%)] [mask-composite:intersect] [-webkit-mask-composite:source-in]"
+            />
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 bg-[radial-gradient(75%_65%_at_50%_40%,transparent_45%,var(--cream)_100%)] mix-blend-screen opacity-70"
+            />
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-[linear-gradient(to_top,var(--cream),transparent)]"
             />
           </div>
+
         </motion.div>
 
         <motion.dl {...fade(0.4)} className="order-3 grid grid-cols-3 gap-6 lg:block">
