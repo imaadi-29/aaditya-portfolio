@@ -10,6 +10,9 @@ import kairoCapture from "@/assets/Kairo-02-Capture-ShareSheet.png.asset.json";
 import kairoConfirm from "@/assets/Kairo-03-Confirm-Extracted-Item.png.asset.json";
 import kairoTimeline from "@/assets/Kairo-04-Timeline.png.asset.json";
 import kairoSpread from "@/assets/Kairo-Portfolio-Spread.png.asset.json";
+import siemensLogo from "@/assets/siemens-logo.png.asset.json";
+import tantrafiestaLogo from "@/assets/tantrafiesta-logo.png.asset.json";
+import abhivyaktiLogo from "@/assets/abhivyakti-logo.png.asset.json";
 
 export type ProjectAssets = {
   logo: string;
@@ -412,40 +415,44 @@ export const siteConfig = {
     {
       org: "Siemens Ltd.",
       role: "Summer Intern",
+      logo: siemensLogo.url,
       meta: "Manufacturing Equipment Center Department · Chh. Sambhajinagar",
       period: "June 2025 – July 2025",
       framing: "Industrial product / AI-enabled systems experience",
       points: [
-        "Supported deployment and testing of an AI-enabled Keyence IV3 vision sensing system.",
+        "Supported the rollout and testing of an AI-enabled Keyence IV3 vision sensing setup.",
         "Worked across machine vision and industrial inspection workflows.",
-        "Analysed 50,000+ daily production records and computed machine downtime and breakdown time.",
-        "Identified 10+ functional bugs during testing.",
-        "Suggested 15+ UI, cosmetic and product improvements.",
+        "Studied 50,000+ daily production records to derive machine downtime and breakdown time.",
+        "Surfaced 10+ functional defects during structured testing cycles.",
+        "Proposed 15+ UI, cosmetic and product improvements.",
       ],
     },
     {
       org: "Abhivyakti 2026 — IIIT Nagpur",
       role: "Marketing Co-Head",
+      logo: abhivyaktiLogo.url,
       meta: "Cultural festival · 25+ events",
       period: "Nov 2025 – March 2026",
       framing: "Growth · user acquisition · campaign strategy · cross-functional execution",
       points: [
-        "Owned marketing strategy and outreach for the festival.",
-        "Ran engagement campaigns and content pipelines.",
-        "Coordinated cross-functional teams and institutional outreach.",
-        "Supported 25+ cultural events.",
+        "Directed growth and outreach initiatives that widened inter-college participation.",
+        "Built engagement campaigns and content pipelines around the festival calendar.",
+        "Partnered with design, operations and event teams to keep execution aligned.",
+        "Backed delivery of 25+ cultural events across the festival.",
       ],
     },
     {
       org: "Tantrafiesta 2025 — IIIT Nagpur",
       role: "Marketing Senior Coordinator",
+      logo: tantrafiestaLogo.url,
       meta: "31+ events · 15,000+ participants · 50,000+ impressions",
       period: "Aug 2025 – Oct 2025",
       framing: "Multi-channel promotion and digital outreach",
       points: [
-        "Executed multi-channel promotion across 31+ events.",
-        "Reached 15,000+ participants through campaign execution.",
-        "Generated 50,000+ digital impressions.",
+        "Led multi-channel promotion spanning 31+ events.",
+        "Drove registrations and turnout from 15,000+ participants.",
+        "Generated 50,000+ digital impressions through campaign execution.",
+        "Coordinated with design, technical and operations teams throughout the fest.",
       ],
     },
   ],

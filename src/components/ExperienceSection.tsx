@@ -38,15 +38,27 @@ export function ExperienceSection() {
                   aria-hidden="true"
                   className="pointer-events-none absolute left-0 top-0 h-full w-[2px] origin-top scale-y-0 bg-primary transition-transform duration-500 ease-out group-hover:scale-y-100"
                 />
-                <div>
-                  <span className="eyebrow text-primary/50">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                  <h3 className="display mt-2 text-2xl transition-colors duration-300 group-hover:text-primary">
-                    {exp.org}
-                  </h3>
-                  <p className="mt-1 text-sm text-primary">{exp.role}</p>
-                  <p className="mt-1 text-xs text-muted-foreground">{exp.meta}</p>
+                <div className="flex items-start gap-4">
+                  {exp.logo && (
+                    <span className="mt-1 flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-primary/15 bg-background/80 p-2 shadow-[0_1px_0_var(--cream-deep)]">
+                      <img
+                        src={exp.logo}
+                        alt={`${exp.org} logo`}
+                        loading="lazy"
+                        className="h-full w-full object-contain"
+                      />
+                    </span>
+                  )}
+                  <div>
+                    <span className="eyebrow text-primary/50">
+                      {String(i + 1).padStart(2, "0")}
+                    </span>
+                    <h3 className="display mt-2 text-2xl transition-colors duration-300 group-hover:text-primary">
+                      {exp.org}
+                    </h3>
+                    <p className="mt-1 text-sm text-primary">{exp.role}</p>
+                    <p className="mt-1 text-xs text-muted-foreground">{exp.meta}</p>
+                  </div>
                 </div>
                 <div>
                   <p className="eyebrow text-muted-foreground">{exp.period}</p>
