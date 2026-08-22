@@ -420,8 +420,7 @@ export const siteConfig = {
       period: "June 2025 – July 2025",
       framing: "Industrial product / AI-enabled systems experience",
       points: [
-        "Supported the rollout and testing of an AI-enabled Keyence IV3 vision sensing setup.",
-        "Worked across machine vision and industrial inspection workflows.",
+        "Supported and deployed the working of an AI-enabled inspection system.",
         "Studied 50,000+ daily production records to derive machine downtime and breakdown time.",
         "Surfaced 10+ functional defects during structured testing cycles.",
         "Proposed 15+ UI, cosmetic and product improvements.",
@@ -435,8 +434,8 @@ export const siteConfig = {
       period: "Nov 2025 – March 2026",
       framing: "Growth · user acquisition · campaign strategy · cross-functional execution",
       points: [
-        "Directed growth and outreach initiatives that widened inter-college participation.",
-        "Built engagement campaigns and content pipelines around the festival calendar.",
+        "Directed growth and outreach initiatives that increased inter-college participation by 40%.",
+        "Built engagement campaigns and content pipelines that helped build and manage a Campus Ambassador Program across 25+ colleges.",
         "Partnered with design, operations and event teams to keep execution aligned.",
         "Backed delivery of 25+ cultural events across the festival.",
       ],
