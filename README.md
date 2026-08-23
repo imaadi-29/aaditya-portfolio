@@ -22,7 +22,7 @@ GitHub: https://github.com/imaadi-29/TokenBrake
 ### Reimagining LinkedIn Jobs
 Product case study focused on improving internship application management for students.
 
-Case Study: https://wide-exoplanet-c11.notion.site/Reimagining-LinkedIn-Jobs-for-Student-Internship-Application-Management-384e6a977bf88062999de4bed3fae995
+Case Study: https://silly-flan-0d4322.netlify.app
 
 ### Kairo
 AI product concept focused on transforming fragmented information into structured, actionable insights.
