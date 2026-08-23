@@ -380,7 +380,7 @@ export const siteConfig = {
   social: {
     linkedin: "https://www.linkedin.com/in/aaditya-dabhadkar-a80a15289",
     github: "https://github.com/imaadi-29/",
-    resume: "",
+    resume: "/aaditya-dabhadkar-resume.pdf",
   },
   thinking: [
     {
