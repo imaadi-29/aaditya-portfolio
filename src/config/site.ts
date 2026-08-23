@@ -123,8 +123,8 @@ export const projects: Project[] = [
     ],
     assets: {
       ...emptyAssets(),
-      heroImage: tbHero.url,
-      gallery: [tbHero.url, tbMetrics.url, tbShield.url],
+      heroImage: tbHero,
+      gallery: [tbHero, tbMetrics, tbShield],
     },
   },
   {
@@ -198,8 +198,8 @@ export const projects: Project[] = [
     ],
     assets: {
       ...emptyAssets(),
-      heroImage: liCover.url,
-      gallery: [liCover.url, liWireframes.url, liMetrics.url],
+      heroImage: liCover,
+      gallery: [liCover, liWireframes, liMetrics],
     },
   },
   {
@@ -324,12 +324,12 @@ export const projects: Project[] = [
     galleryLayout: "mobile",
     assets: {
       ...emptyAssets(),
-      heroImage: kairoSpread.url,
+      heroImage: kairoSpread,
       gallery: [
-        kairoToday.url,
-        kairoCapture.url,
-        kairoConfirm.url,
-        kairoTimeline.url,
+        kairoToday,
+        kairoCapture,
+        kairoConfirm,
+        kairoTimeline,
       ],
     },
   },
@@ -363,7 +363,7 @@ export const siteConfig = {
     phoneHref: "tel:+919423936406",
     location: "India",
     role: "Product-focused AI / Product Thinker",
-    photo: portrait.url,
+    photo: portrait,
     tagline: "Product thinking with a technical edge.",
     positioning: "Product Management × AI × Strategy × Technology",
     intro:
@@ -415,7 +415,7 @@ export const siteConfig = {
     {
       org: "Siemens Ltd.",
       role: "Summer Intern",
-      logo: siemensLogo.url,
+      logo: siemensLogo,
       meta: "Manufacturing Equipment Center Department · Chh. Sambhajinagar",
       period: "June 2025 – July 2025",
       framing: "Industrial product / AI-enabled systems experience",
@@ -429,7 +429,7 @@ export const siteConfig = {
     {
       org: "Abhivyakti 2026 — IIIT Nagpur",
       role: "Marketing Co-Head",
-      logo: abhivyaktiLogo.url,
+      logo: abhivyaktiLogo,
       meta: "Cultural festival · 25+ events",
       period: "Nov 2025 – March 2026",
       framing: "Growth · user acquisition · campaign strategy · cross-functional execution",
@@ -443,7 +443,7 @@ export const siteConfig = {
     {
       org: "Tantrafiesta 2025 — IIIT Nagpur",
       role: "Marketing Senior Coordinator",
-      logo: tantrafiestaLogo.url,
+      logo: tantrafiestaLogo,
       meta: "31+ events · 15,000+ participants · 50,000+ impressions",
       period: "Aug 2025 – Oct 2025",
       framing: "Multi-channel promotion and digital outreach",
