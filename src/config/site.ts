@@ -1,18 +1,18 @@
-import portrait from "@/assets/aaditya-portrait.png.asset.json";
-import liCover from "@/assets/01-cover-hero.png.asset.json";
-import liMetrics from "@/assets/07-success-metrics.png.asset.json";
-import liWireframes from "@/assets/08-wireframes-showcase.png.asset.json";
-import tbHero from "@/assets/tokenbrake-01-hero-dashboard.png.asset.json";
-import tbMetrics from "@/assets/tokenbrake-02-metrics-detail.png.asset.json";
-import tbShield from "@/assets/tokenbrake-03-shield-comparison.png.asset.json";
-import kairoToday from "@/assets/Kairo-01-Today-Digest.png.asset.json";
-import kairoCapture from "@/assets/Kairo-02-Capture-ShareSheet.png.asset.json";
-import kairoConfirm from "@/assets/Kairo-03-Confirm-Extracted-Item.png.asset.json";
-import kairoTimeline from "@/assets/Kairo-04-Timeline.png.asset.json";
-import kairoSpread from "@/assets/Kairo-Portfolio-Spread.png.asset.json";
-import siemensLogo from "@/assets/siemens-logo.png.asset.json";
-import tantrafiestaLogo from "@/assets/tantrafiesta-logo.png.asset.json";
-import abhivyaktiLogo from "@/assets/abhivyakti-logo.png.asset.json";
+import portrait from "@/assets/aaditya-portrait.png";
+import liCover from "@/assets/01-cover-hero.webp";
+import liMetrics from "@/assets/07-success-metrics.webp";
+import liWireframes from "@/assets/08-wireframes-showcase.webp";
+import tbHero from "@/assets/tokenbrake-01-hero-dashboard.webp";
+import tbMetrics from "@/assets/tokenbrake-02-metrics-detail.webp";
+import tbShield from "@/assets/tokenbrake-03-shield-comparison.webp";
+import kairoToday from "@/assets/Kairo-01-Today-Digest.webp";
+import kairoCapture from "@/assets/Kairo-02-Capture-ShareSheet.webp";
+import kairoConfirm from "@/assets/Kairo-03-Confirm-Extracted-Item.webp";
+import kairoTimeline from "@/assets/Kairo-04-Timeline.webp";
+import kairoSpread from "@/assets/Kairo-Portfolio-Spread.webp";
+import siemensLogo from "@/assets/siemens-logo.png";
+import tantrafiestaLogo from "@/assets/tantrafiesta-logo.png";
+import abhivyaktiLogo from "@/assets/abhivyakti-logo.png";
 
 export type ProjectAssets = {
   logo: string;
@@ -123,8 +123,8 @@ export const projects: Project[] = [
     ],
     assets: {
       ...emptyAssets(),
-      heroImage: tbHero.url,
-      gallery: [tbHero.url, tbMetrics.url, tbShield.url],
+      heroImage: tbHero,
+      gallery: [tbHero, tbMetrics, tbShield],
     },
   },
   {
@@ -198,8 +198,8 @@ export const projects: Project[] = [
     ],
     assets: {
       ...emptyAssets(),
-      heroImage: liCover.url,
-      gallery: [liCover.url, liWireframes.url, liMetrics.url],
+      heroImage: liCover,
+      gallery: [liCover, liWireframes, liMetrics],
     },
   },
   {
@@ -324,12 +324,12 @@ export const projects: Project[] = [
     galleryLayout: "mobile",
     assets: {
       ...emptyAssets(),
-      heroImage: kairoSpread.url,
+      heroImage: kairoSpread,
       gallery: [
-        kairoToday.url,
-        kairoCapture.url,
-        kairoConfirm.url,
-        kairoTimeline.url,
+        kairoToday,
+        kairoCapture,
+        kairoConfirm,
+        kairoTimeline,
       ],
     },
   },
@@ -363,7 +363,7 @@ export const siteConfig = {
     phoneHref: "tel:+919423936406",
     location: "India",
     role: "Product-focused AI / Product Thinker",
-    photo: portrait.url,
+    photo: portrait,
     tagline: "Product thinking with a technical edge.",
     positioning: "Product Management × AI × Strategy × Technology",
     intro:
@@ -415,7 +415,7 @@ export const siteConfig = {
     {
       org: "Siemens Ltd.",
       role: "Summer Intern",
-      logo: siemensLogo.url,
+      logo: siemensLogo,
       meta: "Manufacturing Equipment Center Department · Chh. Sambhajinagar",
       period: "June 2025 – July 2025",
       framing: "Industrial product / AI-enabled systems experience",
@@ -429,7 +429,7 @@ export const siteConfig = {
     {
       org: "Abhivyakti 2026 — IIIT Nagpur",
       role: "Marketing Co-Head",
-      logo: abhivyaktiLogo.url,
+      logo: abhivyaktiLogo,
       meta: "Cultural festival · 25+ events",
       period: "Nov 2025 – March 2026",
       framing: "Growth · user acquisition · campaign strategy · cross-functional execution",
@@ -443,7 +443,7 @@ export const siteConfig = {
     {
       org: "Tantrafiesta 2025 — IIIT Nagpur",
       role: "Marketing Senior Coordinator",
-      logo: tantrafiestaLogo.url,
+      logo: tantrafiestaLogo,
       meta: "31+ events · 15,000+ participants · 50,000+ impressions",
       period: "Aug 2025 – Oct 2025",
       framing: "Multi-channel promotion and digital outreach",
